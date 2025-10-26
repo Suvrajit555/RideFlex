@@ -16,25 +16,28 @@ import seltos from "../components/seltos.jpg"
 import tatanexon from "../components/tatanexon.jpg"
 import toyato from "../components/toyato.jpg"
 import verna from "../components/verna.jpg"
+import Navbar from '../components/Navbar';
 // --- Navbar Placeholder ---
 function NavbarPlaceholder() {
   return (
-    <nav className="bg-white dark:bg-gray-900 shadow-md sticky top-0 z-50">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex justify-between items-center h-16">
-          <div className="flex items-center space-x-2">
-            <Car className="h-8 w-8 text-blue-600 dark:text-blue-500" />
-            <span className="text-2xl font-bold text-gray-900 dark:text-white">RideFlex</span>
-          </div>
-          <div className="hidden md:flex items-center space-x-4">
-            <a href="/" className="text-gray-700 dark:text-gray-300">Home</a>
-            <a href="/vehicles" className="text-gray-700 dark:text-gray-300">Vehicles</a>
-            <a href="/login" className="text-gray-700 dark:text-gray-300">Log In</a>
-            <a href="/bookings" className="text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400">My Bookings</a>
-          </div>
-        </div>
-      </div>
-    </nav>
+    //   <nav className="bg-white dark:bg-gray-900 shadow-md sticky top-0 z-50">
+    //     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    //       <div className="flex justify-between items-center h-16">
+    //         <div className="flex items-center space-x-2">
+    //           <Car className="h-8 w-8 text-blue-600 dark:text-blue-500" />
+    //           <span className="text-2xl font-bold text-gray-900 dark:text-white">RideFlex</span>
+    //         </div>
+    //         {/* <div className="hidden md:flex items-center space-x-4">
+    //           <a href="/" className="text-gray-700 dark:text-gray-300">Home</a>
+    //           <a href="/vehicles" className="text-gray-700 dark:text-gray-300">Vehicles</a>
+    //           <a href="/login" className="text-gray-700 dark:text-gray-300">Log In</a>
+    //           <a href="/bookings" className="text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400">My Bookings</a>
+    //         </div> */}
+    //         <Navbar />
+    //       </div>
+    //     </div>
+    //   </nav>
+    <Navbar />
   );
 }
 
@@ -227,7 +230,7 @@ function BookingForm({ vehicle, onClose }) {
   const [discount, setDiscount] = useState(0);
   const promoCodes = {
     RIDE10: 0.1, // 10% discount
-    SAVE50: 50,  // Flat ₹50 discount
+    SAVE50: 0.5,  // Flat ₹50 discount
     FAST5: 0.05  // 5% discount
   };
   const [isSubmitted, setIsSubmitted] = useState(false);

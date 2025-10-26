@@ -46,13 +46,16 @@ export default function BookingDetailsPage() {
                         <h2 className="text-2xl font-bold text-gray-900 dark:text-white mb-2">{booking.vehicle}</h2>
                         <p className="text-gray-700 dark:text-gray-300 mb-2"><strong>Days:</strong> {booking.days}</p>
                         <p className="text-gray-700 dark:text-gray-300 mb-2"><strong>Total:</strong> ₹{booking.total.toLocaleString('en-IN')}</p>
-                        <p className="text-gray-700 dark:text-gray-300 mb-2"><strong>Total:</strong> ₹{booking.finalTotal}</p>
+                        <p className="text-gray-700 dark:text-gray-300 mb-2"><strong>Final Price:</strong> ₹{booking.finalTotal}</p>
                         <p className="text-gray-700 dark:text-gray-300 mb-2"><strong>Name:</strong> {booking.name}</p>
                         <p className="text-gray-700 dark:text-gray-300 mb-2"><strong>Address:</strong> {booking.address}</p>
                         <p className="text-gray-700 dark:text-gray-300 mb-2"><strong>Aadhaar:</strong> {booking.aadhaar}</p>
                         <p className="text-gray-700 dark:text-gray-300 mb-2"><strong>License:</strong> {booking.license}</p>
                         <p className="text-gray-700 dark:text-gray-300 mb-2"><strong>startDate:</strong> {booking.fromDate}</p>
                         <p className="text-gray-700 dark:text-gray-300 mb-2"><strong>EndDate:</strong> {booking.toDate}</p>
+                        <p className="text-gray-700 dark:text-gray-300 mb-2"><strong>EndDate:</strong> {booking.imageUrl}</p>
+
+
                     </div>
                 ))}
             </div>
